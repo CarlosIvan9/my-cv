@@ -161,6 +161,6 @@ of Multinomial Logistic Regression and Principal Component Analysis”
 
 ## Languages
 
-- Spanish: Native
-- English: Fluent
-- Dutch: Advanced reading comprehension; intermediate speaking
+- Spanish: C2
+- English: C1
+- Dutch: B2
