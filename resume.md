@@ -13,7 +13,7 @@ line. It is intended to be used for contact details -->
 <!-- The paragraph after the h1 and ul and before the first h2 is optional. It
 is intended to be used for a short summary. -->
 With 6 years of experience delivering real-world machine learning solutions, I
-aim to use my data analysis skills to enhance organizational decision-making.
+aim to use my data and programming skills to enhance organizational decision-making.
 I’m passionate about innovation and enjoy tackling complex challenges, while
 choosing the simplest approach when multiple solutions achieve the same impact.
 I believe clear communication and effective task prioritization are essential
@@ -22,10 +22,14 @@ ensure results are actionable and aligned with their goals.
 
 ## Skills
 
-- **Technical Foundations:** Machine Learning, Deep Learning, Statistics, NLP, MLOps
-- **Core Data Science Tools:** Python, Git, PyTorch, Keras, XGBoost, MLflow, SQL, R
-- **LLMs:** RAGs, Speech-to-Text, Hugging Face
-- **Complementary Tools:** Azure, Docker, Flask, Microsoft Power BI, Agile/Scrum
+- **AI & Agent Development:** LangGraph, LangChain, Strands, PydanticAI, RAG, LLMs, Embeddings, Crawl4AI
+- **Application Development:** FastAPI, Streamlit
+- **Cloud & DevOps:** Microsoft Azure, Docker Compose, GitHub Actions, CI/CD
+- **Machine Learning:** Statistics, Scikit-learn, PyTorch, Keras, Gradient Boosting, Optuna, SHAP, Clustering, Dimensionality Reduction, Time-Series Forecasting, Recommendation Systems
+- **Programming Languages:** Python (uv), TypeScript (Basic), R
+- **Databases:** PostgreSQL, MongoDB (Basic), Neo4j (Basic), Qdrant (Basic)
+- **MLOps & Data Engineering:** MLflow, Alembic, Evals, Evidently, Airflow (Basic), DVC (Basic), PySpark (Basic)
+- **Development Tools & Practices:** Git, GitHub Copilot, Agile/Scrum
 
 ## Professional Experience
 
@@ -35,14 +39,9 @@ ensure results are actionable and aligned with their goals.
 
 **FPS BOSA — Hiring exam development platform**
 
-Adapted and extended the backend of an AI-powered platform that helps Belgian
-federal departments develop high-quality hiring exams. Implemented Strands AI
-agents to assess exam content against applicable requirements, provide
-actionable feedback, and suggest revisions aligned with relevant criteria.
-Established MLflow-based evaluation workflows to compare AI outputs with
-human-reviewed examples and continuously improve AI feature quality.
+Developed the backend of an AI-powered platform designed to safeguard the quality and consistency of recruitment examinations used to select candidates for Belgium's federal public service. Implemented Strands-based AI agents to assess exams against established requirements, identify shortcomings, and recommend improvements. Built MLflow-based evaluation workflows to benchmark AI outputs against human-reviewed assessments and continuously improve the reliability of the system.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> TypeScript, Strands Agents SDK, Azure OpenAI, Zod, MongoDB,
+<span class="tech-stack"><strong>Tech Stack:</strong> TypeScript, Strands Agents, Azure OpenAI, Zod, MongoDB,
 Mongoose, Python, Evals, MLflow, Docker Compose.</span>
 
 **FPS BOSA — Accessibility statement evaluation platform**
@@ -66,21 +65,18 @@ PI Agent Harnesser.</span>
 
 **Customer Satisfaction (NPS) Prediction**
 
-Developed a machine learning solution to predict customer satisfaction (NPS),
-overseeing all project stages from design through deployment and monitoring for
-model decay. Coordinated the project through stakeholder meetings,
-cross-department collaboration, and clear next steps to ensure alignment and
-successful implementation.
+Developed a machine learning job to predict customer satisfaction (NPS),
+overseeing all project stages from design to deployment, detection of drift and monitoring for
+model-decay. The solution provided earlier identification of at-risk customers and clearer insight into satisfaction drivers, enabling
+teams to take proactive retention actions and strengthen the customer experience.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> Machine learning, model deployment, model-decay monitoring.</span>
+<span class="tech-stack"><strong>Tech Stack:</strong> Python, LightGBM, Optuna, MLflow, SHAP, Pandas.</span>
 
 **Automated Audio Transcription and Classification**
 
 Collaborated on an automated pipeline that extracts audio recordings from an
 API, transcribes them using speech-to-text models, and generates summaries and
 class labels with an LLM.
-
-<span class="tech-stack"><strong>Tech Stack:</strong> API integration, speech-to-text, large language models (LLMs).</span>
 
 ### <span>OMP</span> <span>September 2022 -- January 2024</span>
 
@@ -94,8 +90,7 @@ deep learning models across the company’s 11 benchmark datasets, helped OMP wi
 a forecasting competition, and is now a highlight of OMP’s forecasting
 services.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> Multi-horizon time-series forecasting, statistical models,
-deep learning.</span>
+<span class="tech-stack"><strong>Tech Stack:</strong> LightGBM, Optuna, MLflow, Pandas.</span>
 
 **Robust Driver Analysis**
 
@@ -105,26 +100,22 @@ loss function robust to outliers and robust encodings enabled strong results
 across different datasets, while low runtime let consultants analyze results
 in minutes.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> LightGBM, SHAP, robust loss function, robust encoding.</span>
 
 ### <span>CNH Industrial</span> <span>September 2021 -- June 2022</span>
 
 **Machine Learning Master’s Thesis Intern** | Belgium
 
-**Corn Kernel Detection in Silage Images**
+**Deep learning for monitoring of corn processing quality**
 
-Built a computer vision model to detect corn kernels in corn silage images. The
-model significantly outperformed the company’s model across all metrics,
-improving mAP by 8% and reducing inference time by 36%. It supports real-time
-assessment of corn processing quality in self-propelled forage harvesters.
+Finetuned a computer vision deep neural network using the RetinaNet architecture, with the purpose of detecting corn kernels in corn silage images. Performed weight pruning and quantization to significantly reduce the memory of the model. The model significantly outperformed the one in use by the company in all metrics (+8% in mAP, -36% inference
+time). The low inference time made it possible to be used in the real-time application.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> Computer vision, corn-kernel detection, real-time inference.</span>
 
 ### <span>BBVA</span> <span>September 2018 -- March 2020</span>
 
-**Data Scientist – Fraud Detection** | Mexico
+**Junior Data Scientist – Fraud Detection** | Mexico
 
-**Transaction Fraud Detection**
+**Behavior-Based Fraud Prevention**
 
 Developed a strategy to identify abnormal client behavior and prevent
 fraudulent charges. Clients were clustered based on transaction history, and
@@ -132,7 +123,6 @@ cost-sensitive decision tree models analyzed transactions within each group.
 The deployed project reduced thefts by 8% and false rejections by 33%, saving
 $2 million Mexican pesos (€86,000) per month while improving user experience.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> Client clustering, cost-sensitive decision trees.</span>
 
 **Phishing Victim Risk Prediction**
 
@@ -142,7 +132,6 @@ after classifying just 1% of the population as at risk. The project had the
 potential to prevent $42 million Mexican pesos (€1.8 million) in monthly theft
 without affecting most customers.
 
-<span class="tech-stack"><strong>Tech Stack:</strong> XGBoost, customized loss function.</span>
 
 ## Education
 
